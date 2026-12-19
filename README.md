@@ -13,7 +13,7 @@
 ## Sobre mí
 
 Desarrollador Full Stack con más de 6 años construyendo **sistemas de negocio que están en producción**:
-sistemas de venta y logística, constructores visuales de chatbots, scrapers y microservicios.
+sistemas de venta y logística, plataformas de contact center, scrapers y microservicios.
 Me muevo cómodo de punta a punta: UI en React/Next.js, APIs en Node, .NET y Django, y despliegue con Docker y Azure.
 
 - 🔭 Ahora: automatización con IA y arquitectura de frontends grandes en Next.js.
@@ -23,7 +23,6 @@ Me muevo cómodo de punta a punta: UI en React/Next.js, APIs en Node, .NET y Dja
 
 | Proyecto | Qué resuelve | Stack |
 |---|---|---|
-| **[Builder de chatbots](https://github.com/christian-tong/builder-socialmedia)** | Editor visual de flujos (drag & drop) con nodos de IA, consultas MySQL, condiciones y tokens. | Next.js · React Flow · Radix UI · Docker |
 | **[Scraper PJe TRF5](https://github.com/christian-tong/scraper-challenge)** | Scraper HTTP sin navegador: sesión con cookies, listado de procesos y descarga de PDFs, con CLI interactiva. | TypeScript · Node 20 · Cheerio |
 | **[Registro de clientes con microservicios](https://github.com/christian-tong/PruebaTecnica-IAInfinite-Backend)** | Servicios de seguridad y clientes que se comunican por colas, con tokens en Redis. | Node · Hapi · RabbitMQ · Redis · MySQL · Angular |
 
